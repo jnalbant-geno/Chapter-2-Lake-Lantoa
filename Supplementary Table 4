@@ -1,7 +1,7 @@
 "Supplementary Table 4: Age-depth model output and calculated Hg flux, OM%, C:N ratios, and charcoal accumulation rate for LL2 sediments.",,,,,,,,,,,,,
 ,Age,,,,,,,,,,,,
 Depth,Min.,Max.,Median,Mean,Sed,Vol,DBD,Hg concentration,Hg Flux,Organic matter,C:N,Charcoal concentration,CHAR 
-(cm),(cal BP),,,,(cm2/yr),(mL),(g/cm2),(ng/g1),(µg/m2/yr),(%),(ratio),(particles/cm3),(particles/cm2/yr)
+(cm),(cal BP),,,,(cm2/yr),(mL),(g/cm2),(ng/g1),(Âµg/m2/yr),(%),(ratio),(particles/cm3),(particles/cm2/yr)
 0,446,607,541,538,0.059,2.5,0.184988566,73.3557,8.01,24.16392418,,0.4,0.0236
 1,484,613,558,554,0.056,,,,,,,,
 2,519,621,576,571,0.059,2.5,,,,,,0,0
